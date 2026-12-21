@@ -5,7 +5,7 @@ pipeline {
     environment {
         REGISTRY = "localhost:5000"
         IMAGE_NAME = "anil-demo-app"
-        DOCKER = "C:/Program Files/Docker/Docker/resources/bin/docker.exe"
+        DOCKER =  "C:/Users/sanik/AppData/Local/Programs/DockerDesktop/resources/bin/docker.exe"
         PYTHON = "C:/Users/sanik/AppData/Local/Programs/Python/Python314/python.exe"
     }
 
